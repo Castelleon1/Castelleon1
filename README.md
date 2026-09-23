@@ -13,6 +13,6 @@ Atualmente cursando Bacharelado em Sistema de Informação no Instituto Federal 
 --------------
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Castelleon1&show_icons=true&theme=radical" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Castelleon1&layout=compact&langs_count=7&theme=dracula" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=Castelleon1&show_icons=true&theme=radical" />
+  <img height="180"  src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Castelleon1&layout=compact&langs_count=7&theme=dracula" />
 </div>
