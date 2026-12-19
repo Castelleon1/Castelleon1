@@ -6,14 +6,6 @@ Atualmente cursando Bacharelado em Sistemas de Informação no Instituto Federal
 
 ---
 
-### 🎯 Foco Atual
-* 🐍 **Python** aplicado a dados (programação funcional, tratamento de erros, manipulação e limpeza de dados)
-* 🗄️ **SQL** e modelagem de bancos de dados relacionais
-* 🔄 Construção de **pipelines ETL** e boas práticas de qualidade e imutabilidade de dados
-* 🔜 Próximos passos: *Pandas*, *arquivos CSV/JSON*, *Docker* e *Cloud*
-
----
-
 ### 🛠️ Tecnologias
 
 <div>
